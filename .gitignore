@@ -1,0 +1,8 @@
+﻿.fyers_nifty_token.json
+.fyers_sensex_token.json
+fyers_nifty_5yr_cache/
+fyers_sensex_cache/
+__pycache__/
+*.pyc
+*.parquet
+.env
